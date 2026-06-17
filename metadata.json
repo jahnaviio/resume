@@ -1,0 +1,6 @@
+{
+  "name": "Resume Layout Tailor",
+  "description": "Convert your existing resume into a role-specific resume while preserving layout exactly and exporting to Google Docs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
